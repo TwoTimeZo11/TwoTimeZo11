@@ -11,4 +11,5 @@ ABOUT ME!
 Interests: ponytown, art, unstable smp, nightshades, minecraft, other stuff
 
 <img width="403" height="46" alt="image" src="https://github.com/user-attachments/assets/3899e960-21df-44bc-bde7-41bc712532a7" />
-BYI <width="200" height="200"> 
+
+<width="200" height="200" alt="text" BYI> 
