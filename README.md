@@ -5,4 +5,4 @@ Though, this is what we're going to use for now! very buns looking I know.
 firstly, heres credit for most of my resources: https://rentry.co/wermy?utm_source=Pinterest&utm_medium=organic and https://rentry.co/rinn?utm_source=Pinterest&utm_medium=organic  
 
 ABOUT ME!
-<clickme> 
+<clickme> Pronouns: They/them (or any idgaf) and no im not sharing my actual identity bc thats nobodies business.<3
