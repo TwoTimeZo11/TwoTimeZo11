@@ -14,3 +14,12 @@ Interests: ponytown, art, unstable smp, nightshades, minecraft, other stuff
 
 BYI
 
+dont ask personal questions bro please
+
+dont bring up my gender.
+
+dont harass me for any reason like my gender, religion, preferences, ect
+
+yes you may absolutely ask for my art links
+
+please be cautious talking to me, I have mental issues, am not well, and do not act certain ways that people find "good". This includes regressive behavior, impulsive behavior, depressive behavior, and occasionally psychotic behavior and thinking things that arent true. I am working on diagnosis so i cant really say what for sure, but please iwec at all times.
