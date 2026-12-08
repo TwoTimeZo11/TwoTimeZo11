@@ -4,3 +4,5 @@ Hello! My name is TwoTime (based on a song, not the character) and I SUCK at cod
 Though, this is what we're going to use for now! very buns looking I know.
 firstly, heres credit for most of my resources: https://rentry.co/wermy?utm_source=Pinterest&utm_medium=organic and https://rentry.co/rinn?utm_source=Pinterest&utm_medium=organic  
 
+ABOUT ME!
+<clickme> 
