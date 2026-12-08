@@ -4,6 +4,8 @@
 Though, this is what we're going to use for now! very buns looking I know.
 ✟firstly, heres credit for most of my resources: https://rentry.co/wermy?utm_source=Pinterest&utm_medium=organic and https://rentry.co/rinn?utm_source=Pinterest&utm_medium=organic  
 
+‧̍̊·̊‧̥°̩̥˚̩̩̥͙°̩̥‧̥·̊‧̍̊ ♡ °̩̥˚̩̩̥͙°̩̥ ·͙̩̩͙˚̩̥̩̥̩̩̥͙·̩̩̥͙̩̩̥͙˚̩̥̩̥̩̩͙‧͙ °̩̥˚̩̩̥͙°̩ ♡ ‧·‧°˚̥͙°̩̥‧̥·̊‧̍̊
+
 ABOUT ME!
  
  ✟Pronouns: They/them (or any idgaf) and no im not sharing my actual identity bc thats nobodies business.<3
@@ -11,6 +13,8 @@ ABOUT ME!
 ✟Interests: ponytown, art, unstable smp, nightshades, minecraft, other stuff
 
 <img width="403" height="46" alt="image" src="https://github.com/user-attachments/assets/3899e960-21df-44bc-bde7-41bc712532a7" />
+
+‧̍̊·̊‧̥°̩̥˚̩̩̥͙°̩̥‧̥·̊‧̍̊ ♡ °̩̥˚̩̩̥͙°̩̥ ·͙̩̩͙˚̩̥̩̥̩̩̥͙·̩̩̥͙̩̩̥͙˚̩̥̩̥̩̩͙‧͙ °̩̥˚̩̩̥͙°̩ ♡ ‧·‧°˚̥͙°̩̥‧̥·̊‧̍̊
 
 ✟BYI✟
 
